@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jan Patrick Dela Rosa | Projects</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Linked CSS -->
+  <link rel="stylesheet" href="css/projects.css" />
+</head>
+<body>
+
+  <!-- Background Grid & Glow -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <!-- Navbar (Same across pages) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+        JP<span class="dot">.</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Projects Section -->
+  <main id="projects" class="projects-section">
+    <div class="projects-container">
+
+      <!-- Section Header -->
+      <div class="projects-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-folder-open"></i>
+          <span>My Portfolio</span>
+        </div>
+        <h1 class="projects-title">
+          Featured Work &amp; <span class="gradient-text">Projects</span>
+        </h1>
+        <p class="projects-subtitle">
+          Explore my categorized work across interface design, software systems, and technical documentation.
+        </p>
+      </div>
+
+      <!-- 3 Category Cards -->
+      <div class="projects-grid">
+
+        <!-- 1. UI/UX Design -->
+        <article class="project-card" data-category="uiux">
+          <div class="project-card-top">
+            <div class="project-head">
+              <span class="project-icon"><i class="fa-solid fa-pen-nib"></i></span>
+              <h2>UI/UX Design</h2>
+            </div>
+            <span class="project-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+
+          <p class="project-desc">
+            Interactive interface structures, screen layouts, and visual communication assets designed for usability and clarity.
+          </p>
+
+          <div class="tag-list">
+            <span class="project-tag">Wireframes</span>
+            <span class="project-tag">Interface</span>
+            <span class="project-tag">Visual Materials</span>
+          </div>
+
+          <div class="preview-box" aria-hidden="true">
+            <div class="preview-ui-grid">
+              <div class="preview-ui-sidebar"></div>
+              <div class="preview-ui-main">
+                <div class="preview-ui-bar"></div>
+                <div class="preview-ui-blocks">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="explore-btn" data-target="uiux">
+            <span>Explore Designs</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </button>
+        </article>
+
+        <!-- 2. System Projects -->
+        <article class="project-card" data-category="systems">
+          <div class="project-card-top">
+            <div class="project-head">
+              <span class="project-icon"><i class="fa-solid fa-diagram-project"></i></span>
+              <h2>System Projects</h2>
+            </div>
+            <span class="project-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+
+          <p class="project-desc">
+            Structured software platforms and web-based systems built around real workflows, data tracking, and monitoring.
+          </p>
+
+          <div class="tag-list">
+            <span class="project-tag">Capstone</span>
+            <span class="project-tag">Web Systems</span>
+          </div>
+
+          <div class="preview-box" aria-hidden="true">
+            <div class="preview-sys-panel">
+              <div class="preview-sys-top">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="preview-sys-body">
+                <div class="preview-sys-col"></div>
+                <div class="preview-sys-col active-col"></div>
+                <div class="preview-sys-col"></div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="explore-btn" data-target="systems">
+            <span>Explore Systems</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </button>
+        </article>
+
+        <!-- 3. Technical Writing -->
+        <article class="project-card" data-category="writing">
+          <div class="project-card-top">
+            <div class="project-head">
+              <span class="project-icon"><i class="fa-solid fa-file-lines"></i></span>
+              <h2>Technical Writing</h2>
+            </div>
+            <span class="project-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+
+          <p class="project-desc">
+            Clear academic research papers, user guides, project proposals, and formal system documentation.
+          </p>
+
+          <div class="tag-list">
+            <span class="project-tag">IMRAD</span>
+            <span class="project-tag">Manuals</span>
+            <span class="project-tag">Proposal</span>
+            <span class="project-tag">Capstone Manuscript</span>
+          </div>
+
+          <div class="preview-box" aria-hidden="true">
+            <div class="preview-doc-sheet">
+              <div class="preview-doc-title"></div>
+              <div class="preview-doc-line w-85"></div>
+              <div class="preview-doc-line w-100"></div>
+              <div class="preview-doc-line w-70"></div>
+            </div>
+          </div>
+
+          <button type="button" class="explore-btn" data-target="writing">
+            <span>Explore Documentation</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </button>
+        </article>
+
+      </div>
+
+      <!-- Bottom Helper / Selected Category Status Bar -->
+      <div class="category-status-bar" id="categoryStatusBar">
+        Select a category to view individual projects or explore case studies.
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer Strip (Same as index and about) -->
+  <footer class="contact-strip" aria-label="Contact and Availability">
+    <div class="strip-container">
+      <a href="mailto:janpatrickabonitadelarosa@gmail.com" class="strip-item">
+        <i class="fa-solid fa-envelope"></i>
+        <span>janpatrickabonitadelarosa@gmail.com</span>
+      </a>
+      <span class="divider">|</span>
+      <a href="tel:09469233152" class="strip-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>09469233152</span>
+      </a>
+      <span class="divider">|</span>
+       <div class="social-block">
+            <div class="social-row">
+              <a href="https://www.facebook.com/profile.php?id=61597169686736" class="social-pill">FB</a>
+              <a href="https://www.instagram.com/phaathh/" class="social-pill">IG</a>
+              <a href="http://x.com/JPADelaRosa" class="social-pill">X</a>
+              </a>
+            </div>
+          </div>
+      <span class="divider">|</span>
+      <span class="strip-status">
+        <span class="pulse-dot"></span>
+        <span>Open to Opportunities</span>
+      </span>
+    </div>
+  </footer>
+<!-- Project Details Modal -->
+<div class="project-modal" id="projectModal" aria-hidden="true">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <div>
+        <h2 id="modalTitle">Category Projects</h2>
+        <p id="modalSubtitle">Select a project to view details or open its link.</p>
+      </div>
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="modal-body" id="modalProjectList">
+      <!-- Dito awtomatikong lalabas ang mga project na ilalagay mo sa projects.js -->
+    </div>
+  </div>
+</div>
+  <!-- Linked JavaScript -->
+  <script src="js/projects.js"></script>
+</body>
+</html>

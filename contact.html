@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jan Patrick Dela Rosa | Contact</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Linked CSS -->
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+
+  <!-- Background Grid & Glow -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <!-- Navbar (Same across pages) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+        JP<span class="dot">.</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Contact Section (No separate footer strip; details are inside Contact) -->
+  <main id="contact" class="contact-section">
+    <div class="contact-container">
+
+      <!-- Header -->
+      <div class="contact-header">
+        <div class="section-badge">
+          <i class="fa-regular fa-comment-dots"></i>
+          <span>Get in Touch</span>
+        </div>
+        <h1 class="contact-title">
+          Let's Build Something <span class="gradient-text">Together</span>
+        </h1>
+        <p class="contact-subtitle">
+          Whether you have an OJT/entry-level opportunity, a project idea, or just want to connect—reach out anytime.
+        </p>
+      </div>
+
+      <!-- Two-Column Grid -->
+      <div class="contact-grid">
+
+        <!-- Left Card: Contact Details -->
+        <section class="panel-card" aria-label="Contact Details">
+          <div class="panel-head">
+            <h2>Contact Details</h2>
+            <p>Direct channels for professional inquiries</p>
+          </div>
+
+          <div class="detail-list">
+            <div class="detail-row">
+              <div class="detail-left">
+                <span class="detail-icon"><i class="fa-regular fa-envelope"></i></span>
+                <div>
+                  <span class="detail-label">Email Me (To)</span>
+                  <strong class="detail-value" id="recipientEmailText">janpatrickabonitadelarosa@gmail.com</strong>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+                <span id="copyBtnLabel">Copy</span>
+              </button>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-left">
+                <span class="detail-icon"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <span class="detail-label">Phone / Mobile</span>
+                  <strong class="detail-value">09469233152</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-left">
+                <span class="detail-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <span class="detail-label">Location</span>
+                  <strong class="detail-value">San Pablo City, Laguna, Philippines</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-left">
+                <span class="detail-icon"><i class="fa-solid fa-briefcase"></i></span>
+                <div>
+                  <span class="detail-label">Availability</span>
+                  <strong class="detail-value status-inline">
+                    <span class="pulse-dot"></span>
+                    <span>Open to Opportunities</span>
+                  </strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-block">
+            <div class="social-row">
+              <a href="https://www.facebook.com/profile.php?id=61597169686736" class="social-pill">FB</a>
+              <a href="https://www.instagram.com/phaathh/" class="social-pill">IG</a>
+              <a href="http://x.com/JPADelaRosa" class="social-pill">X</a>
+              </a>
+            </div>
+          </div>
+
+          <p class="response-note">Average response time: within 24 hours</p>
+        </section>
+
+        <!-- Right Card: Email-Style Send a Message Form (To -> From) -->
+        <section class="panel-card" aria-label="Send a Message">
+          <div class="panel-head">
+            <h2>Send a Message</h2>
+            <p>Your message goes directly to my email with your sender address as From.</p>
+          </div>
+
+          <form class="message-form" id="emailMessageForm">
+            <!-- Email Header Bar: TO (fixed) and FROM (sender email) -->
+            <div class="mail-routing-box">
+              <div class="routing-row">
+                <label for="toEmail" class="routing-tag">To:</label>
+                <input
+                  type="email"
+                  id="toEmail"
+                  name="toEmail"
+                  class="routing-input readonly-to"
+                  value="janpatrickabonitadelarosa@gmail.com"
+                  readonly
+                />
+              </div>
+
+              <div class="routing-row">
+                <label for="fromEmail" class="routing-tag">From:</label>
+                <input
+                  type="email"
+                  id="fromEmail"
+                  name="fromEmail"
+                  class="routing-input"
+                  placeholder="your.email@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="senderName">Full Name</label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="senderName"
+                  class="field-input"
+                  placeholder="e.g., Juan Dela Cruz"
+                  required
+                />
+              </div>
+
+              <div class="field-group">
+                <label for="mailSubject">Subject</label>
+                <input
+                  type="text"
+                  id="mailSubject"
+                  name="mailSubject"
+                  class="field-input"
+                  placeholder="e.g., OJT / Project Inquiry"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="mailBody">Message</label>
+              <textarea
+                id="mailBody"
+                name="mailBody"
+                class="field-textarea"
+                rows="3"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Linked JavaScript -->
+  <script src="js/contact.js"></script>
+</body>
+</html>
